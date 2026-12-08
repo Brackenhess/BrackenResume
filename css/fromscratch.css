@@ -1,0 +1,59 @@
+body{
+    background-color:whitesmoke;
+    text-align:center;
+}
+.page-ribbon {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    padding: 10px 16px;
+    background-color: rgb(160, 160, 168);
+}
+.page-ribbon a {
+    color: rgb(32, 61, 61);
+    font-weight: bold;
+    text-decoration: none;
+}
+.page-ribbon a:hover {
+    text-decoration: underline;
+}
+h1{
+    color:darkblack;
+    text-align:center;
+}
+ul,ol {
+    list-style-position: inside;
+}
+ol {
+    font-size: 18px;
+    margin: 0;
+}
+#investing-image{
+    width: 40%;
+    height: auto;
+}
+.section {
+    display: inline-block;
+    background-color:lightblue;
+    font-weight: bold;
+    padding: 4px;
+}
+ol > li::marker {
+    font-weight: bold;
+}
+.font-emphasis {
+    font-style: italic;
+    font-weight: bold;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 25px;
+}
+.commentary {
+    font-style: italic;
+    font-weight: bold;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 15px;
+}
+#viz1796700593233 {
+    max-width: 90%;
+    margin: 0 auto;
+}
